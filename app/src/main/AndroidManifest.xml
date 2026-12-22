@@ -3,7 +3,7 @@
 
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:label="My Web App"
+        android:label="Portion"
         android:usesCleartextTraffic="false">
         <activity
             android:name=".MainActivity"
