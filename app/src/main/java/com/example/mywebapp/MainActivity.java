@@ -23,7 +23,7 @@ public class MainActivity extends Activity {
 
         webView.setWebViewClient(new WebViewClient());
 
-        webView.loadUrl("https://shiny-strudel-f6700e.netlify.app");
+        webView.loadUrl("https://portion-8757-704610956167.asia-southeast1.run.app");
     }
 
     @Override
