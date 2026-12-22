@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.mywebapp'
+    namespace 'com.example.portion'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.example.mywebapp'
+        applicationId 'com.example.portion'
         minSdk 23
         targetSdk 35
         versionCode 1
